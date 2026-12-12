@@ -34,7 +34,7 @@ function Books({ night }: { night: boolean }) {
 function Scene({ night }: { night: boolean }) {
   const id = night ? 'n' : 'd'
   return (
-    <svg viewBox="0 0 1140 300" preserveAspectRatio="xMaxYMax slice" className={`h-full w-full ${night ? 'hidden dark:block' : 'dark:hidden'}`} aria-hidden>
+    <svg viewBox="0 0 1140 300" preserveAspectRatio="xMidYMax slice" className={`absolute top-0 h-[300px] w-[1140px] max-md:-left-[600px] md:left-0 md:h-full md:w-full ${night ? 'hidden dark:block' : 'dark:hidden'}`} aria-hidden>
       <defs>
         <linearGradient id={`sky${id}`} x1="0" y1="0" x2="0" y2="1">
           {night ? (
@@ -81,7 +81,7 @@ function Scene({ night }: { night: boolean }) {
       <path d={NEAR} fill={night ? '#0E1A2A' : '#1F3A2E'} />
       <Books night={night} />
       {!night && (
-        <g fill="none" stroke="#7A3B2A" strokeWidth="1.6" strokeLinecap="round">
+        <g className="max-md:hidden" fill="none" stroke="#7A3B2A" strokeWidth="1.6" strokeLinecap="round">
           <path d="M640 70q4-5 8 0q4-5 8 0" />
           <path d="M670 52q4-5 8 0q4-5 8 0" />
           <path d="M610 90q4-5 8 0q4-5 8 0" />
