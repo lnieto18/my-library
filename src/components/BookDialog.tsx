@@ -3,9 +3,12 @@ import type { Book } from '../types'
 import { tintOf } from '../lib/palette'
 import { Cover } from './Cover'
 import { Icon } from './Icon'
+import { withLectura } from '../lib/progress'
+import { LECTURA_LABEL } from '../types'
+import { LecturaSelector, ProgressEditor } from './Progress'
 import { Button, Chip, IconButton, Modal } from './ui'
 
-export function BookDialog({ book, onClose, onToggleRead, onEdit, onDelete }: { book: Book; onClose: () => void; onToggleRead: () => void; onEdit: () => void; onDelete: () => void }) {
+export function BookDialog({ book, onClose, onChange, onEdit, onDelete }: { book: Book; onClose: () => void; onChange: (patch: Partial<Book>) => void; onEdit: () => void; onDelete: () => void }) {
   const [confirm, setConfirm] = useState(false)
   const tiles: [string, string | null, string][] = [
     ['País', book.pais, 'bg-mint'],
@@ -22,9 +25,17 @@ export function BookDialog({ book, onClose, onToggleRead, onEdit, onDelete }: { 
         </div>
         <div className="flex flex-wrap justify-center gap-2">
           <Chip tone={book.estado === 'usado' ? 'butter' : 'lilac'}>{book.estado === 'usado' ? 'Usado' : 'Nuevo'}</Chip>
-          <Chip tone={book.leido ? 'mint' : 'peach'}>{book.leido ? 'Leído' : 'Por leer'}</Chip>
+          <Chip tone={book.lectura === 'leido' ? 'mint' : book.lectura === 'leyendo' ? 'lilac' : 'peach'}>{LECTURA_LABEL[book.lectura]}</Chip>
           {book.genero && <Chip tone="lilac">{book.genero}</Chip>}
         </div>
+        <LecturaSelector
+          value={book.lectura}
+          onChange={(l) => {
+            const n = withLectura(book, l)
+            onChange({ lectura: n.lectura, pagina: n.pagina, porcentaje: n.porcentaje })
+          }}
+        />
+        {book.lectura === 'leyendo' && <ProgressEditor book={book} onChange={onChange} />}
         <dl className="grid w-full grid-cols-2 gap-2.5 text-left">
           {tiles.map(([k, v, bg]) => (
             <div key={k} className={`rounded-2xl px-3.5 py-3 ${bg} ${k === 'Editorial' ? 'col-span-2' : ''}`}>
@@ -51,13 +62,10 @@ export function BookDialog({ book, onClose, onToggleRead, onEdit, onDelete }: { 
           </div>
         ) : (
           <div className="flex w-full items-center gap-2.5">
-            <Button variant="accent" className="flex-1" onClick={onToggleRead}>
-              <Icon name="check" size={18} strokeWidth={2.4} />
-              {book.leido ? 'Marcar como por leer' : 'Marcar como leído'}
+            <Button variant="soft" className="flex-1" onClick={onEdit}>
+              <Icon name="edit" size={18} />
+              Editar datos
             </Button>
-            <IconButton label="Editar" className="size-12" onClick={onEdit}>
-              <Icon name="edit" size={20} />
-            </IconButton>
             <IconButton label="Eliminar" className="size-12 text-[#a63a2b] dark:text-[#f2a193]" onClick={() => setConfirm(true)}>
               <Icon name="trash" size={20} />
             </IconButton>

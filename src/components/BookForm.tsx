@@ -1,9 +1,11 @@
 import { useId, useMemo, useState, type FormEvent } from 'react'
 import type { Book, BookDraft, Estado } from '../types'
+import { withLectura, withPaginas } from '../lib/progress'
 import { Icon } from './Icon'
+import { LecturaSelector, ProgressEditor } from './Progress'
 import { Button, Modal } from './ui'
 
-const empty: BookDraft = { titulo: '', autor: '', genero: null, pais: null, editorial: null, anio: null, estado: 'nuevo', leido: false, notas: null }
+const empty: BookDraft = { titulo: '', autor: '', genero: null, pais: null, editorial: null, anio: null, estado: 'nuevo', lectura: 'porleer', paginas: null, pagina: null, porcentaje: 0, notas: null }
 
 function Field({ label, required, children, id }: { label: string; required?: boolean; children: React.ReactNode; id: string }) {
   return (
@@ -73,11 +75,17 @@ export function BookForm({ book, books, onSave, onClose }: { book?: Book; books:
             ))}
           </div>
         </fieldset>
-        <label className="flex min-h-12 cursor-pointer items-center justify-between rounded-[14px] bg-surface px-4 text-[15px] font-medium">
-          ¿Ya lo leíste?
-          <input type="checkbox" role="switch" checked={d.leido} onChange={(e) => set({ leido: e.target.checked })} className="peer sr-only" />
-          <span aria-hidden className="relative h-7 w-12 rounded-full bg-track transition peer-checked:bg-accent peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent after:absolute after:top-0.5 after:left-0.5 after:size-6 after:rounded-full after:bg-white after:shadow after:transition peer-checked:after:translate-x-5" />
-        </label>
+        <fieldset className="m-0 flex flex-col gap-1.5 border-0 p-0">
+          <legend className="mb-1.5 p-0 text-[13px] font-semibold">Estado de lectura</legend>
+          <LecturaSelector value={d.lectura} onChange={(l) => setD((x) => ({ ...x, ...withLectura(x, l) }))} />
+        </fieldset>
+        {d.lectura === 'leyendo' ? (
+          <ProgressEditor book={{ ...d, id: 'nuevo' }} onChange={(patch) => setD((x) => ({ ...x, ...patch }))} />
+        ) : (
+          <Field label="Páginas totales (opcional)" id={`${uid}-pg`}>
+            <input id={`${uid}-pg`} type="number" inputMode="numeric" min={1} className={input} placeholder="Ej. 320" value={d.paginas ?? ''} onChange={(e) => setD((x) => ({ ...x, ...withPaginas(x, e.target.value ? Number(e.target.value) : null) }))} />
+          </Field>
+        )}
         <Field label="Anotaciones" id={`${uid}-notas`}>
           <textarea id={`${uid}-notas`} rows={2} className={`${input} py-3`} placeholder="Regalo de, para vender, leer junto a…" value={d.notas ?? ''} onChange={(e) => set({ notas: e.target.value === '' ? null : e.target.value })} />
         </Field>

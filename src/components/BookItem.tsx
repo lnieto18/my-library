@@ -1,7 +1,9 @@
 import type { Book } from '../types'
 import { tintOf } from '../lib/palette'
 import { Cover } from './Cover'
+import { progressOf } from '../lib/progress'
 import { Icon } from './Icon'
+import { ProgressBar } from './Progress'
 import { Chip } from './ui'
 
 export function BookItem({ book, onOpen }: { book: Book; onOpen: (b: Book) => void }) {
@@ -17,14 +19,16 @@ export function BookItem({ book, onOpen }: { book: Book; onOpen: (b: Book) => vo
         <span className="truncate text-[13px] text-muted">{book.autor || 'Autor desconocido'}</span>
         <span className="mt-1 flex flex-wrap items-center gap-1.5 text-xs text-muted">
           <Chip className={book.estado === 'usado' ? 'bg-butter text-butter-fg' : ''}>{book.estado === 'usado' ? 'Usado' : 'Nuevo'}</Chip>
-          {book.leido && (
+          {book.lectura === 'leido' && (
             <Chip tone="mint">
               <Icon name="check" size={12} strokeWidth={3} className="mr-1" />
               Leído
             </Chip>
           )}
+          {book.lectura === 'leyendo' && <Chip tone="lilac">Leyendo · {progressOf(book)}%</Chip>}
           <span>{[book.anio, book.editorial].filter(Boolean).join(' · ')}</span>
         </span>
+        {book.lectura === 'leyendo' && <ProgressBar value={progressOf(book)} className="mt-1.5" />}
       </span>
     </button>
   )

@@ -1,6 +1,7 @@
 import { get, set } from 'idb-keyval'
 import seed from '../data/libros.json'
 import type { Book } from '../types'
+import { normalizeBook } from './normalize'
 
 /**
  * Capa de datos. Hoy guarda en el dispositivo (IndexedDB, funciona sin conexión).
@@ -16,9 +17,9 @@ const KEY = 'libreria:v1:books'
 
 export const localRepo: BookRepo = {
   async load() {
-    const stored = await get<Book[]>(KEY)
-    if (stored) return stored
-    const initial = seed as Book[]
+    const stored = await get<unknown[]>(KEY)
+    if (stored) return stored.map(normalizeBook)
+    const initial = (seed as unknown[]).map(normalizeBook)
     await set(KEY, initial)
     return initial
   },

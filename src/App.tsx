@@ -31,7 +31,11 @@ const TITLES: Record<View, [string, string]> = {
 
 export default function App() {
   const { books, ready, add, update, remove, addMany, replaceAll } = useBooks()
-  const { dark, toggle } = useTheme()
+  const { dark, toggle: toggleTheme } = useTheme()
+  const toggle = (e: React.MouseEvent<HTMLElement>) => {
+    const r = e.currentTarget.getBoundingClientRect()
+    toggleTheme({ x: r.left + r.width / 2, y: r.top + r.height / 2 })
+  }
   const [view, setView] = useState<View>('catalogo')
   const [filters, setFilters] = useState<Filters>(emptyFilters)
   const [openId, setOpenId] = useState<string | null>(null)
@@ -41,10 +45,12 @@ export default function App() {
   const fac = useMemo(() => facets(books), [books])
   const shown = useMemo(() => applyFilters(books, filters), [books, filters])
   const counts = useMemo(() => {
-    const leidos = books.filter((b) => b.leido).length
+    const leidos = books.filter((b) => b.lectura === 'leido').length
+    const leyendo = books.filter((b) => b.lectura === 'leyendo').length
     const usados = books.filter((b) => b.estado === 'usado').length
-    return { leidos, porLeer: books.length - leidos, usados, nuevos: books.length - usados }
+    return { leidos, leyendo, porLeer: books.length - leidos - leyendo, usados, nuevos: books.length - usados }
   }, [books])
+  const reading = useMemo(() => (filters.q || filters.lectura !== 'todos' ? [] : books.filter((b) => b.lectura === 'leyendo')), [books, filters.q, filters.lectura])
   const active = countActive(filters)
   const open = books.find((b) => b.id === openId) ?? null
   const clear = () => setFilters({ ...emptyFilters, orden: filters.orden })
@@ -131,13 +137,14 @@ export default function App() {
                 <div className="mt-2 h-2.5 overflow-hidden rounded-full bg-track" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} aria-label="Libros leídos">
                   <div className="h-full rounded-full bg-accent" style={{ width: `${pct}%` }} />
                 </div>
-                <p className="mt-2 text-[13px] text-muted">{counts.porLeer} libros por leer</p>
+                <p className="mt-2 text-[13px] text-muted">{counts.leyendo > 0 ? `${counts.leyendo} leyendo · ` : ''}{counts.porLeer} por leer</p>
               </div>
 
               <div className="-mx-5 flex gap-2 overflow-x-auto px-5 pb-1 md:hidden [scrollbar-width:none]" role="group" aria-label="Atajos">
                 {([
                   ['Por leer', filters.lectura === 'porleer', () => setFilters({ ...filters, lectura: filters.lectura === 'porleer' ? 'todos' : 'porleer' }), 'peach'],
-                  ['Leídos', filters.lectura === 'leidos', () => setFilters({ ...filters, lectura: filters.lectura === 'leidos' ? 'todos' : 'leidos' }), 'mint'],
+                  ['Leyendo', filters.lectura === 'leyendo', () => setFilters({ ...filters, lectura: filters.lectura === 'leyendo' ? 'todos' : 'leyendo' }), 'lilac'],
+                  ['Leídos', filters.lectura === 'leido', () => setFilters({ ...filters, lectura: filters.lectura === 'leido' ? 'todos' : 'leido' }), 'mint'],
                   ['Nuevos', filters.estados.includes('nuevo'), () => setFilters({ ...filters, estados: filters.estados.includes('nuevo') ? [] : ['nuevo'] }), 'lilac'],
                   ['Usados', filters.estados.includes('usado'), () => setFilters({ ...filters, estados: filters.estados.includes('usado') ? [] : ['usado'] }), 'butter'],
                 ] as const).map(([l, on, fn, t]) => (
@@ -147,7 +154,7 @@ export default function App() {
                 ))}
               </div>
 
-              <Catalog books={shown} total={books.length} filters={filters} setFilters={setFilters} activeCount={active + (filters.q ? 1 : 0)} onOpen={(b) => setOpenId(b.id)} onAdd={() => setForm('new')} onClear={() => setFilters({ ...emptyFilters, orden: filters.orden })} />
+              <Catalog books={shown} reading={reading} total={books.length} filters={filters} setFilters={setFilters} activeCount={active + (filters.q ? 1 : 0)} onOpen={(b) => setOpenId(b.id)} onAdd={() => setForm('new')} onClear={() => setFilters({ ...emptyFilters, orden: filters.orden })} />
             </>
           )}
           {view === 'stats' && <Stats books={books} />}
@@ -195,7 +202,7 @@ export default function App() {
         <BookDialog
           book={open}
           onClose={() => setOpenId(null)}
-          onToggleRead={() => update(open.id, { leido: !open.leido })}
+          onChange={(patch) => update(open.id, patch)}
           onEdit={() => setForm(open)}
           onDelete={() => {
             remove(open.id)

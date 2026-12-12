@@ -12,8 +12,8 @@ describe('parseRows', () => {
   it('lee el formato del Excel original', () => {
     const { books, warnings } = parseRows(rows)
     expect(books).toHaveLength(2)
-    expect(books[0]).toMatchObject({ titulo: 'Drácula', anio: 2017, estado: 'nuevo', leido: false, notas: 'Nanito <3', genero: null })
-    expect(books[1]).toMatchObject({ anio: null, leido: true, estado: 'nuevo' })
+    expect(books[0]).toMatchObject({ titulo: 'Drácula', anio: 2017, estado: 'nuevo', lectura: 'porleer', notas: 'Nanito <3', genero: null })
+    expect(books[1]).toMatchObject({ anio: null, lectura: 'leido', estado: 'nuevo' })
     expect(warnings.join(' ')).toContain('"M"')
   })
   it('avisa si falta la columna Título', () => {
@@ -24,7 +24,7 @@ describe('parseRows', () => {
 describe('splitDuplicates y toRows', () => {
   const b = (o: Partial<Book> = {}): Book => ({
     id: '1', titulo: 'Drácula', autor: 'Bram Stoker', genero: null, pais: null, editorial: null, anio: 2017,
-    estado: 'nuevo', leido: false, notas: null, ...o,
+    estado: 'nuevo', lectura: 'porleer', paginas: null, pagina: null, porcentaje: 0, notas: null, ...o,
   })
   it('detecta repetidos', () => {
     const { id: _id, ...draft } = b()
@@ -33,8 +33,12 @@ describe('splitDuplicates y toRows', () => {
     expect(r.fresh).toHaveLength(1)
   })
   it('exporta con el mismo formato que se importa', () => {
-    const out = toRows([b({ leido: true, estado: 'usado' })])
-    expect(out[1]).toEqual(['Drácula', 'Bram Stoker', '', '', '', 2017, 'U', 'S', ''])
-    expect(parseRows(out).books[0]).toMatchObject({ titulo: 'Drácula', leido: true, estado: 'usado' })
+    const out = toRows([b({ lectura: 'leido', estado: 'usado' })])
+    expect(out[1]).toEqual(['Drácula', 'Bram Stoker', '', '', '', 2017, 'U', 'S', '', 'Leído', '', '', 100])
+    expect(parseRows(out).books[0]).toMatchObject({ titulo: 'Drácula', lectura: 'leido', estado: 'usado' })
+  })
+  it('lee estado de lectura, páginas y avance', () => {
+    const r = parseRows([['Título', 'Autor', 'Estado de lectura', 'Páginas totales', 'Página actual'], ['Carrie', 'King', 'Leyendo', '200', '50']])
+    expect(r.books[0]).toMatchObject({ lectura: 'leyendo', paginas: 200, pagina: 50, porcentaje: 25 })
   })
 })

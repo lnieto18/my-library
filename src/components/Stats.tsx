@@ -41,14 +41,15 @@ function Bars({ rows, color }: { rows: [string, number][]; color: string }) {
 
 export function Stats({ books }: { books: Book[] }) {
   const s = useMemo(() => {
-    const leidos = books.filter((b) => b.leido).length
+    const leidos = books.filter((b) => b.lectura === 'leido').length
+    const leyendo = books.filter((b) => b.lectura === 'leyendo').length
     const usados = books.filter((b) => b.estado === 'usado').length
     const years = new Map<number, number>()
     for (const b of books) if (b.anio !== null) years.set(b.anio, (years.get(b.anio) ?? 0) + 1)
     const ys = [...years.keys()]
     const rows: [number, number][] = []
     if (ys.length) for (let y = Math.max(Math.min(...ys), Math.max(...ys) - 11); y <= Math.max(...ys); y++) rows.push([y, years.get(y) ?? 0])
-    return { leidos, usados, nuevos: books.length - usados, rows, sinAnio: books.filter((b) => b.anio === null).length }
+    return { leidos, leyendo, usados, nuevos: books.length - usados, rows, sinAnio: books.filter((b) => b.anio === null).length }
   }, [books])
   const maxY = Math.max(1, ...s.rows.map((r) => r[1]))
   const card = 'rounded-3xl bg-surface p-5'
@@ -62,7 +63,7 @@ export function Stats({ books }: { books: Book[] }) {
             {s.leidos}
             <span className="ml-1.5 text-base font-normal text-muted">de {books.length}</span>
           </p>
-          <p className="mt-2 text-[13px] text-muted">Te faltan {books.length - s.leidos} por leer. ¡Vas a tu ritmo!</p>
+          <p className="mt-2 text-[13px] text-muted">{s.leyendo > 0 ? `${s.leyendo} leyendo ahora · ` : ''}Te faltan {books.length - s.leidos - s.leyendo} por empezar. ¡Vas a tu ritmo!</p>
         </div>
       </section>
       <div className="grid grid-cols-2 gap-4 lg:col-span-2">

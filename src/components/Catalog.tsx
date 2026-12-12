@@ -1,8 +1,10 @@
-import { useState } from 'react'
 import type { Book } from '../types'
-import { type Filters, type Orden } from '../lib/filters'
+import { groupByAutor, type Filters, type Orden } from '../lib/filters'
 import { BookItem } from './BookItem'
 import { Icon } from './Icon'
+import { progressOf } from '../lib/progress'
+import { ProgressBar } from './Progress'
+import { Cover } from './Cover'
 import { Button } from './ui'
 
 const ORDENES: [Orden, string][] = [
@@ -13,10 +15,11 @@ const ORDENES: [Orden, string][] = [
   ['reciente', 'Añadidos últimamente'],
 ]
 
-const heading = (f: Filters) => (f.lectura === 'porleer' ? 'Por leer' : f.lectura === 'leidos' ? 'Leídos' : 'Todos mis libros')
+const heading = (f: Filters) => (f.lectura === 'porleer' ? 'Por leer' : f.lectura === 'leyendo' ? 'Leyendo' : f.lectura === 'leido' ? 'Leídos' : 'Todos mis libros')
 
 export function Catalog({
   books,
+  reading,
   total,
   filters,
   setFilters,
@@ -26,6 +29,7 @@ export function Catalog({
   onClear,
 }: {
   books: Book[]
+  reading: Book[]
   total: number
   filters: Filters
   setFilters: (f: Filters) => void
@@ -34,10 +38,32 @@ export function Catalog({
   onAdd: () => void
   onClear: () => void
 }) {
-  const [grid] = useState(true)
   const f = filters
+  const groups = f.agrupar ? groupByAutor(books) : null
   return (
     <section aria-label="Catálogo" className="flex flex-col gap-4">
+      {reading.length > 0 && (
+        <section aria-label="Leyendo ahora" className="flex flex-col gap-2.5">
+          <h2 className="font-display text-[22px] font-medium tracking-tight">Leyendo ahora</h2>
+          <ul className="-mx-5 m-0 flex list-none gap-3 overflow-x-auto px-5 pb-1 md:mx-0 md:px-0 [scrollbar-width:none]">
+            {reading.map((b) => (
+              <li key={b.id} className="w-[270px] shrink-0">
+                <button type="button" onClick={() => onOpen(b)} className="flex w-full cursor-pointer items-center gap-3 rounded-[20px] bg-lilac p-2.5 pr-4 text-left">
+                  <Cover book={b} className="h-20 w-14" letter="text-4xl" />
+                  <span className="flex min-w-0 flex-1 flex-col gap-1">
+                    <span className="line-clamp-2 font-display text-[16px] leading-snug font-semibold">{b.titulo}</span>
+                    <span className="truncate text-[12px] text-muted">{b.autor}</span>
+                    <ProgressBar value={progressOf(b)} className="bg-bg/60" />
+                    <span className="text-[12px] font-semibold text-lilac-fg">
+                      {progressOf(b)}%{b.paginas ? ` · pág. ${b.pagina ?? 0} de ${b.paginas}` : ''}
+                    </span>
+                  </span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-baseline gap-3">
           <h2 className="font-display text-[26px] font-medium tracking-tight md:text-3xl">{heading(f)}</h2>
@@ -51,6 +77,9 @@ export function Catalog({
               Limpiar filtros
             </button>
           )}
+          <button type="button" aria-pressed={f.agrupar} onClick={() => setFilters({ ...f, agrupar: !f.agrupar })} className={`min-h-10 cursor-pointer rounded-full px-4 text-[13px] font-semibold ${f.agrupar ? 'bg-brand text-white' : 'bg-surface'}`}>
+            Por autor
+          </button>
           <div className="relative">
             <label htmlFor="orden" className="sr-only">
               Ordenar por
@@ -90,8 +119,26 @@ export function Catalog({
             </button>
           )}
         </div>
+      ) : groups ? (
+        <div className="flex flex-col gap-5">
+          {groups.map((g) => (
+            <section key={g.autor} aria-label={g.autor} className="flex flex-col gap-2.5">
+              <h3 className="flex flex-wrap items-baseline gap-x-2 font-display text-lg font-medium">
+                {g.autor}
+                <span className="text-[13px] font-normal whitespace-nowrap text-muted">{g.books.length} {g.books.length === 1 ? 'libro' : 'libros'}</span>
+              </h3>
+              <ul className="m-0 grid list-none gap-3 p-0 md:grid-cols-2 2xl:grid-cols-3">
+                {g.books.map((b) => (
+                  <li key={b.id}>
+                    <BookItem book={b} onOpen={onOpen} />
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+        </div>
       ) : (
-        <ul className={`m-0 grid list-none gap-3 p-0 ${grid ? 'md:grid-cols-2 2xl:grid-cols-3' : ''}`}>
+        <ul className="m-0 grid list-none gap-3 p-0 md:grid-cols-2 2xl:grid-cols-3">
           {books.map((b) => (
             <li key={b.id} className="[content-visibility:auto] [contain-intrinsic-size:auto_96px]">
               <BookItem book={b} onOpen={onOpen} />

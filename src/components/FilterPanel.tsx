@@ -60,7 +60,7 @@ interface Props {
   filters: Filters
   onChange: (f: Filters) => void
   facets: Facets
-  counts: { leidos: number; porLeer: number; nuevos: number; usados: number }
+  counts: { leidos: number; leyendo: number; porLeer: number; nuevos: number; usados: number }
   layout?: 'side' | 'sheet'
 }
 
@@ -73,6 +73,7 @@ export function FilterPanel({ filters: f, onChange, facets, counts, layout = 'si
   const desde = f.desde ?? min
   const hasta = f.hasta ?? max
   const yearActive = f.desde !== null || f.hasta !== null
+  const idAutor = useId()
   const idFrom = useId()
   const idTo = useId()
   return (
@@ -81,7 +82,10 @@ export function FilterPanel({ filters: f, onChange, facets, counts, layout = 'si
         <Pill on={f.lectura === 'porleer'} tone="peach" onClick={() => lect('porleer')}>
           Por leer · {counts.porLeer}
         </Pill>
-        <Pill on={f.lectura === 'leidos'} tone="mint" onClick={() => lect('leidos')}>
+        <Pill on={f.lectura === 'leyendo'} tone="lilac" onClick={() => lect('leyendo')}>
+          Leyendo · {counts.leyendo}
+        </Pill>
+        <Pill on={f.lectura === 'leido'} tone="mint" onClick={() => lect('leido')}>
           Leídos · {counts.leidos}
         </Pill>
       </Group>
@@ -102,6 +106,32 @@ export function FilterPanel({ filters: f, onChange, facets, counts, layout = 'si
           ))}
         </Group>
       )}
+      <div className="flex flex-col gap-2">
+        <label htmlFor={idAutor} className="text-[13px] font-semibold">
+          Autor
+        </label>
+        <div className="relative">
+          <input
+            id={idAutor}
+            type="search"
+            list={`${idAutor}-list`}
+            value={f.autor}
+            onChange={(e) => set({ autor: e.target.value })}
+            placeholder="Escribe un autor…"
+            className="min-h-11 w-full rounded-xl border-0 bg-surface px-3.5 text-[15px] placeholder:text-muted"
+          />
+          <datalist id={`${idAutor}-list`}>
+            {facets.autores.map((a) => (
+              <option key={a} value={a} />
+            ))}
+          </datalist>
+        </div>
+        <label className="flex min-h-10 cursor-pointer items-center justify-between rounded-xl bg-surface px-3.5 text-[14px] font-medium">
+          Agrupar libros por autor
+          <input type="checkbox" role="switch" checked={f.agrupar} onChange={(e) => set({ agrupar: e.target.checked })} className="peer sr-only" />
+          <span aria-hidden className="relative h-6 w-11 rounded-full bg-track transition peer-checked:bg-accent peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent after:absolute after:top-0.5 after:left-0.5 after:size-5 after:rounded-full after:bg-white after:shadow after:transition peer-checked:after:translate-x-5" />
+        </label>
+      </div>
       <div className="flex gap-3">
         <Select label="País" value={f.pais} options={facets.paises} onChange={(pais) => set({ pais })} />
         <Select label="Editorial" value={f.editorial} options={facets.editoriales} onChange={(editorial) => set({ editorial })} />

@@ -1,4 +1,5 @@
-import type { Book, BookDraft } from '../types'
+import type { Book, BookDraft, Lectura } from '../types'
+import { LECTURA_LABEL } from '../types'
 import { norm } from './text'
 
 export interface ParseResult {
@@ -6,9 +7,9 @@ export interface ParseResult {
   warnings: string[]
 }
 
-const HEADERS = ['Título', 'Autor', 'Género', 'País', 'Editorial', 'Año de adquisición', 'Estado de adquisición', '¿Leído?', 'Anotaciones']
+const HEADERS = ['Título', 'Autor', 'Género', 'País', 'Editorial', 'Año de adquisición', 'Estado de adquisición', '¿Leído?', 'Anotaciones', 'Estado de lectura', 'Páginas totales', 'Página actual', 'Avance %']
 
-type Col = 'titulo' | 'autor' | 'genero' | 'pais' | 'editorial' | 'anio' | 'estado' | 'leido' | 'notas'
+type Col = 'titulo' | 'autor' | 'genero' | 'pais' | 'editorial' | 'anio' | 'estado' | 'leido' | 'notas' | 'lectura' | 'paginas' | 'pagina' | 'porcentaje'
 
 function colOf(h: string): Col | null {
   const n = norm(h).replace(/[¿?]/g, '')
@@ -18,7 +19,11 @@ function colOf(h: string): Col | null {
   if (n === 'pais') return 'pais'
   if (n === 'editorial') return 'editorial'
   if (n.startsWith('ano de adq') || n === 'ano') return 'anio'
+  if (n.startsWith('estado de lectura') || n === 'lectura') return 'lectura'
   if (n.startsWith('estado')) return 'estado'
+  if (n.startsWith('paginas')) return 'paginas'
+  if (n.startsWith('pagina actual') || n === 'pagina') return 'pagina'
+  if (n.startsWith('avance') || n === 'porcentaje') return 'porcentaje'
   if (n === 'leido') return 'leido'
   if (n.startsWith('anotacion') || n === 'notas') return 'notas'
   return null
@@ -51,6 +56,12 @@ export function parseRows(rows: unknown[][]): ParseResult {
     const e = norm(get('estado'))
     if (e && !['n', 'u', 'nuevo', 'usado'].includes(e)) warnings.push(`Fila ${line}: estado "${get('estado')}" no reconocido; se guardó como Nuevo.`)
     const l = norm(get('leido'))
+    const ln = norm(get('lectura'))
+    const lectura: Lectura = ln.startsWith('leyendo') ? 'leyendo' : ln.startsWith('leido') ? 'leido' : ln.startsWith('por') ? 'porleer' : ['s', 'si', 'sí', 'x', 'true', '1'].includes(l) ? 'leido' : 'porleer'
+    const numOr = (v: string): number | null => (/^\d+([.,]\d+)?$/.test(v) ? Number(v.replace(',', '.')) : null)
+    const paginas = numOr(get('paginas'))
+    const pagina = numOr(get('pagina'))
+    const pct = numOr(get('porcentaje'))
     const y = /^\d{4}$/.test(get('anio')) ? Number(get('anio')) : null
     books.push({
       titulo,
@@ -60,7 +71,10 @@ export function parseRows(rows: unknown[][]): ParseResult {
       editorial: orNull(get('editorial')),
       anio: y,
       estado: e === 'u' || e === 'usado' ? 'usado' : 'nuevo',
-      leido: ['s', 'si', 'sí', 'x', 'true', '1'].includes(l),
+      lectura,
+      paginas,
+      pagina: lectura === 'leyendo' ? pagina : lectura === 'leido' ? paginas : null,
+      porcentaje: lectura === 'leido' ? 100 : lectura === 'leyendo' ? (pct ?? (paginas && pagina !== null ? Math.round((pagina / paginas) * 100) : 0)) : 0,
       notas: orNull(get('notas')),
     })
   })
@@ -96,8 +110,12 @@ export function toRows(books: Book[]): (string | number)[][] {
       b.editorial ?? '',
       b.anio ?? '',
       b.estado === 'usado' ? 'U' : 'N',
-      b.leido ? 'S' : 'N',
+      b.lectura === 'leido' ? 'S' : 'N',
       b.notas ?? '',
+      LECTURA_LABEL[b.lectura],
+      b.paginas ?? '',
+      b.pagina ?? '',
+      b.lectura === 'leyendo' ? b.porcentaje : b.lectura === 'leido' ? 100 : 0,
     ]),
   ]
 }

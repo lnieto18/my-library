@@ -8,8 +8,11 @@
   "editorial": "Conecta",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l002",
@@ -20,8 +23,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l003",
@@ -32,8 +38,11 @@
   "editorial": "Planeta",
   "anio": 2019,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l004",
@@ -44,8 +53,11 @@
   "editorial": "Planeta",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l005",
@@ -56,8 +68,11 @@
   "editorial": "Planeta",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l006",
@@ -68,8 +83,11 @@
   "editorial": "Espasa",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l007",
@@ -80,8 +98,11 @@
   "editorial": null,
   "anio": 2008,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l008",
@@ -92,8 +113,11 @@
   "editorial": "Planeta",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l009",
@@ -104,8 +128,11 @@
   "editorial": "Lumen",
   "anio": 2023,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Maleja :3"
+  "notas": "Maleja :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l010",
@@ -116,8 +143,11 @@
   "editorial": "Norma",
   "anio": 2019,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l011",
@@ -128,8 +158,11 @@
   "editorial": "Negret Books",
   "anio": 2016,
   "estado": "nuevo",
-  "leido": true,
-  "notas": "<3"
+  "notas": "<3",
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l012",
@@ -140,8 +173,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l013",
@@ -152,8 +188,11 @@
   "editorial": "Seix Barral",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l014",
@@ -164,8 +203,11 @@
   "editorial": "B",
   "anio": 2014,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Está en donde manguito"
+  "notas": "Está en donde manguito",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l015",
@@ -176,8 +218,11 @@
   "editorial": "Códice",
   "anio": 2016,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l016",
@@ -188,8 +233,11 @@
   "editorial": "Booket",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l017",
@@ -200,8 +248,11 @@
   "editorial": "DeBolsillo",
   "anio": 2018,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l018",
@@ -212,8 +263,11 @@
   "editorial": "Destino",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l019",
@@ -224,8 +278,11 @@
   "editorial": "Planeta",
   "anio": 2021,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l020",
@@ -236,8 +293,11 @@
   "editorial": "Universidad del Rosario",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l021",
@@ -248,8 +308,11 @@
   "editorial": "Aguilar",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito"
+  "notas": "Juanito",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l022",
@@ -260,8 +323,11 @@
   "editorial": "Tendencias",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l023",
@@ -272,8 +338,11 @@
   "editorial": "IM Editores",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l024",
@@ -284,8 +353,11 @@
   "editorial": "Editorial Committee",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l025",
@@ -296,8 +368,11 @@
   "editorial": "Panamericana",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Nanito <3"
+  "notas": "Nanito <3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l026",
@@ -308,8 +383,11 @@
   "editorial": "Grijalbo",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l027",
@@ -320,8 +398,11 @@
   "editorial": "Grijalbo",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l028",
@@ -332,8 +413,11 @@
   "editorial": "Espasa",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l029",
@@ -344,8 +428,11 @@
   "editorial": "Espasa",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l030",
@@ -356,8 +443,11 @@
   "editorial": "Clownplanet",
   "anio": 2023,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l031",
@@ -368,8 +458,11 @@
   "editorial": "Espasa",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": true,
-  "notas": "Juanito <3"
+  "notas": "Juanito <3",
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l032",
@@ -380,8 +473,11 @@
   "editorial": "Espasa",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l033",
@@ -392,8 +488,11 @@
   "editorial": "Espasa",
   "anio": 2023,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l034",
@@ -404,8 +503,11 @@
   "editorial": "Espasa",
   "anio": 2023,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l035",
@@ -416,8 +518,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l036",
@@ -428,8 +533,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l037",
@@ -440,8 +548,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2020,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l038",
@@ -452,8 +563,11 @@
   "editorial": "Destino",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l039",
@@ -464,8 +578,11 @@
   "editorial": "Planeta",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l040",
@@ -476,8 +593,11 @@
   "editorial": "Planeta",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l041",
@@ -488,8 +608,11 @@
   "editorial": "Planeta",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l042",
@@ -500,8 +623,11 @@
   "editorial": "Planeta",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l043",
@@ -512,8 +638,11 @@
   "editorial": "Planeta",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l044",
@@ -524,8 +653,11 @@
   "editorial": "Planeta",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l045",
@@ -536,8 +668,11 @@
   "editorial": "Mondadori",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l046",
@@ -548,8 +683,11 @@
   "editorial": "Planeta",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l047",
@@ -560,8 +698,11 @@
   "editorial": "Blanco y Negro",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l048",
@@ -572,8 +713,11 @@
   "editorial": "Blackie Books",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l049",
@@ -584,8 +728,11 @@
   "editorial": "Panamericana",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l050",
@@ -596,8 +743,11 @@
   "editorial": "Panamericana",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l051",
@@ -608,8 +758,11 @@
   "editorial": "Panamericana",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l052",
@@ -620,8 +773,11 @@
   "editorial": "Navona",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l053",
@@ -632,8 +788,11 @@
   "editorial": "Planeta",
   "anio": null,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l054",
@@ -644,8 +803,11 @@
   "editorial": "Grupo Zeta",
   "anio": null,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l055",
@@ -656,8 +818,11 @@
   "editorial": "Stilo",
   "anio": null,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l056",
@@ -668,8 +833,11 @@
   "editorial": "Panamericana",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l057",
@@ -680,8 +848,11 @@
   "editorial": "Barnes & Noble",
   "anio": 2014,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l058",
@@ -692,8 +863,11 @@
   "editorial": "Rey Naranjo",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l059",
@@ -704,8 +878,11 @@
   "editorial": "Círculo de lectores",
   "anio": null,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l060",
@@ -716,8 +893,11 @@
   "editorial": "Milla Ediciones",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l061",
@@ -728,8 +908,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2018,
   "estado": "nuevo",
-  "leido": true,
-  "notas": "Me gusta leer <3"
+  "notas": "Me gusta leer <3",
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l062",
@@ -740,8 +923,11 @@
   "editorial": "Planeta",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l063",
@@ -752,8 +938,11 @@
   "editorial": "Alfaguara",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l064",
@@ -764,8 +953,11 @@
   "editorial": "Edhasa",
   "anio": 2025,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l065",
@@ -776,8 +968,11 @@
   "editorial": "Cátedra",
   "anio": 2019,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l066",
@@ -788,8 +983,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l067",
@@ -800,8 +998,11 @@
   "editorial": "Panamericana",
   "anio": 2019,
   "estado": "usado",
-  "leido": false,
-  "notas": "Leer junto \"El extranjero\""
+  "notas": "Leer junto \"El extranjero\"",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l068",
@@ -812,8 +1013,11 @@
   "editorial": "Panamericana",
   "anio": 2019,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l069",
@@ -824,8 +1028,11 @@
   "editorial": "Panamericana",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l070",
@@ -836,8 +1043,11 @@
   "editorial": "Milla Ediciones",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l071",
@@ -848,8 +1058,11 @@
   "editorial": "Círculo de Lectores",
   "anio": 2015,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l072",
@@ -860,8 +1073,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l073",
@@ -872,8 +1088,11 @@
   "editorial": "Planeta",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l074",
@@ -884,8 +1103,11 @@
   "editorial": "Panamericana",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l075",
@@ -896,8 +1118,11 @@
   "editorial": "Norma",
   "anio": 2019,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l076",
@@ -908,8 +1133,11 @@
   "editorial": "Círculo de lectores",
   "anio": 2015,
   "estado": "usado",
-  "leido": true,
-  "notas": "Comprado en septimazo <3"
+  "notas": "Comprado en septimazo <3",
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l077",
@@ -920,8 +1148,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l078",
@@ -932,8 +1163,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l079",
@@ -944,8 +1178,11 @@
   "editorial": "DeBolsillo",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Está en donde manguito"
+  "notas": "Está en donde manguito",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l080",
@@ -956,8 +1193,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l081",
@@ -968,8 +1208,11 @@
   "editorial": "Planeta",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": true,
-  "notas": "<3"
+  "notas": "<3",
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l082",
@@ -980,8 +1223,11 @@
   "editorial": "Alfaguara",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l083",
@@ -992,8 +1238,11 @@
   "editorial": "DeBolsillo",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l084",
@@ -1004,8 +1253,11 @@
   "editorial": "Panamericana",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l085",
@@ -1016,8 +1268,11 @@
   "editorial": "Panamericana",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l086",
@@ -1028,8 +1283,11 @@
   "editorial": "China",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l087",
@@ -1040,8 +1298,11 @@
   "editorial": "Planeta",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l088",
@@ -1052,8 +1313,11 @@
   "editorial": "Seix Barral",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l089",
@@ -1064,8 +1328,11 @@
   "editorial": "Edhasa",
   "anio": null,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l090",
@@ -1076,8 +1343,11 @@
   "editorial": "DeBolsillo",
   "anio": 2009,
   "estado": "usado",
-  "leido": false,
-  "notas": "Camilo"
+  "notas": "Camilo",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l091",
@@ -1088,8 +1358,11 @@
   "editorial": "Planeta",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l092",
@@ -1100,8 +1373,11 @@
   "editorial": "Planeta",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l093",
@@ -1112,8 +1388,11 @@
   "editorial": "Punto de lectura",
   "anio": 2008,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l094",
@@ -1124,8 +1403,11 @@
   "editorial": "Salamandra",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito ♥"
+  "notas": "Juanito ♥",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l095",
@@ -1136,8 +1418,11 @@
   "editorial": "Salamandra",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito ♥"
+  "notas": "Juanito ♥",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l096",
@@ -1148,8 +1433,11 @@
   "editorial": "Salamandra",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito ♥"
+  "notas": "Juanito ♥",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l097",
@@ -1160,8 +1448,11 @@
   "editorial": "Salamandra",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito ♥"
+  "notas": "Juanito ♥",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l098",
@@ -1172,8 +1463,11 @@
   "editorial": "Salamandra",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito ♥"
+  "notas": "Juanito ♥",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l099",
@@ -1184,8 +1478,11 @@
   "editorial": "Salamandra",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito ♥"
+  "notas": "Juanito ♥",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l100",
@@ -1196,8 +1493,11 @@
   "editorial": "Salamandra",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito ♥"
+  "notas": "Juanito ♥",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l101",
@@ -1208,8 +1508,11 @@
   "editorial": "Salamandra",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito ♥"
+  "notas": "Juanito ♥",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l102",
@@ -1220,8 +1523,11 @@
   "editorial": "Salamandra",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito ♥"
+  "notas": "Juanito ♥",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l103",
@@ -1232,8 +1538,11 @@
   "editorial": "Salamandra",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito ♥"
+  "notas": "Juanito ♥",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l104",
@@ -1244,8 +1553,11 @@
   "editorial": "Minotauro",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l105",
@@ -1256,8 +1568,11 @@
   "editorial": "Booket",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l106",
@@ -1268,8 +1583,11 @@
   "editorial": "Austral",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito"
+  "notas": "Juanito",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l107",
@@ -1280,8 +1598,11 @@
   "editorial": "Byblos",
   "anio": 2014,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l108",
@@ -1292,8 +1613,11 @@
   "editorial": "Taschen",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Dani"
+  "notas": "Dani",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l109",
@@ -1304,8 +1628,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l110",
@@ -1316,8 +1643,11 @@
   "editorial": "Norma",
   "anio": 2019,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l111",
@@ -1328,8 +1658,11 @@
   "editorial": "Alianza",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l112",
@@ -1340,8 +1673,11 @@
   "editorial": "Alfaguara",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l113",
@@ -1352,8 +1688,11 @@
   "editorial": "Octaedro",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l114",
@@ -1364,8 +1703,11 @@
   "editorial": "Libros Cúpula",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito ♥"
+  "notas": "Juanito ♥",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l115",
@@ -1376,8 +1718,11 @@
   "editorial": "Planeta Comics",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l116",
@@ -1388,8 +1733,11 @@
   "editorial": "Arqueiro",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Julito"
+  "notas": "Julito",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l117",
@@ -1400,8 +1748,11 @@
   "editorial": "Grupo Zeta",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l118",
@@ -1412,8 +1763,11 @@
   "editorial": "Suma",
   "anio": 2016,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l119",
@@ -1424,8 +1778,11 @@
   "editorial": "Colección Andanzas",
   "anio": 2014,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l120",
@@ -1436,8 +1793,11 @@
   "editorial": "Alfaguara",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l121",
@@ -1448,8 +1808,11 @@
   "editorial": "Cátedra - Letras Hispánicas",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l122",
@@ -1460,8 +1823,11 @@
   "editorial": "Panamericana",
   "anio": 2019,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l123",
@@ -1472,8 +1838,11 @@
   "editorial": "Momo",
   "anio": 2008,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l124",
@@ -1484,8 +1853,11 @@
   "editorial": "Siruela",
   "anio": 2015,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l125",
@@ -1496,8 +1868,11 @@
   "editorial": "Rey Naranjo",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l126",
@@ -1508,8 +1883,11 @@
   "editorial": "B",
   "anio": 2018,
   "estado": "usado",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l127",
@@ -1520,8 +1898,11 @@
   "editorial": "Vergara",
   "anio": 2021,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Está en donde manguito"
+  "notas": "Está en donde manguito",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l128",
@@ -1532,8 +1913,11 @@
   "editorial": "Grijalbo",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito"
+  "notas": "Juanito",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l129",
@@ -1544,8 +1928,11 @@
   "editorial": "Planeta",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Está en donde manguito"
+  "notas": "Está en donde manguito",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l130",
@@ -1556,8 +1943,11 @@
   "editorial": "Norma",
   "anio": 2006,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l131",
@@ -1568,8 +1958,11 @@
   "editorial": "Plataforma ficción",
   "anio": null,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l132",
@@ -1580,8 +1973,11 @@
   "editorial": "Panamericana",
   "anio": 2007,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l133",
@@ -1592,8 +1988,11 @@
   "editorial": "Austral",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito"
+  "notas": "Juanito",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l134",
@@ -1604,8 +2003,11 @@
   "editorial": "Planeta",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l135",
@@ -1616,8 +2018,11 @@
   "editorial": "Norma",
   "anio": 2019,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l136",
@@ -1628,8 +2033,11 @@
   "editorial": "Norma",
   "anio": 2004,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l137",
@@ -1640,8 +2048,11 @@
   "editorial": "Planeta",
   "anio": 2015,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l138",
@@ -1652,8 +2063,11 @@
   "editorial": "Alfaguara",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": true,
-  "notas": "Maleja"
+  "notas": "Maleja",
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l139",
@@ -1664,8 +2078,11 @@
   "editorial": "Enlace",
   "anio": 2019,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l140",
@@ -1676,8 +2093,11 @@
   "editorial": "Plata",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l141",
@@ -1688,8 +2108,11 @@
   "editorial": "Austral",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": true,
-  "notas": "Juanito <3"
+  "notas": "Juanito <3",
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l142",
@@ -1700,8 +2123,11 @@
   "editorial": "Sincronía",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l143",
@@ -1712,8 +2138,11 @@
   "editorial": "Planeta",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l144",
@@ -1724,8 +2153,11 @@
   "editorial": "Planeta",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l145",
@@ -1736,8 +2168,11 @@
   "editorial": "Aguilar",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito <3"
+  "notas": "Juanito <3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l146",
@@ -1748,8 +2183,11 @@
   "editorial": "Planeta",
   "anio": 2023,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l147",
@@ -1760,8 +2198,11 @@
   "editorial": "Alfaguara",
   "anio": 2018,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Me gusta leer <3"
+  "notas": "Me gusta leer <3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l148",
@@ -1772,8 +2213,11 @@
   "editorial": "Planeta",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l149",
@@ -1784,8 +2228,11 @@
   "editorial": "VR Editoras",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l150",
@@ -1796,8 +2243,11 @@
   "editorial": "Alfaguara",
   "anio": 2006,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l151",
@@ -1808,8 +2258,11 @@
   "editorial": "Instituto Huilense de Cultura",
   "anio": null,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l152",
@@ -1820,8 +2273,11 @@
   "editorial": "Libro al viento",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Tata"
+  "notas": "Tata",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l153",
@@ -1832,8 +2288,11 @@
   "editorial": "Bestiario",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l154",
@@ -1844,8 +2303,11 @@
   "editorial": "Vestigio",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l155",
@@ -1856,8 +2318,11 @@
   "editorial": "Laguna Libros",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Club de lectura"
+  "notas": "Club de lectura",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l156",
@@ -1868,8 +2333,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l157",
@@ -1880,8 +2348,11 @@
   "editorial": "Planeta",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Camila"
+  "notas": "Camila",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l158",
@@ -1892,8 +2363,11 @@
   "editorial": "Planeta",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l159",
@@ -1904,8 +2378,11 @@
   "editorial": "Punto de lectura",
   "anio": 2010,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l160",
@@ -1916,8 +2393,11 @@
   "editorial": "Alfaguara",
   "anio": 2016,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l161",
@@ -1928,8 +2408,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l162",
@@ -1940,8 +2423,11 @@
   "editorial": "Austral",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito <3"
+  "notas": "Juanito <3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l163",
@@ -1952,8 +2438,11 @@
   "editorial": "Alfaguara",
   "anio": 2023,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Maleja :3"
+  "notas": "Maleja :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l164",
@@ -1964,8 +2453,11 @@
   "editorial": "Norma",
   "anio": 2020,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l165",
@@ -1976,8 +2468,11 @@
   "editorial": "Buena Semilla",
   "anio": 2019,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l166",
@@ -1988,8 +2483,11 @@
   "editorial": "Barnes & Noble",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Santi <3"
+  "notas": "Santi <3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l167",
@@ -2000,8 +2498,11 @@
   "editorial": "Planeta",
   "anio": 2012,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l168",
@@ -2012,8 +2513,11 @@
   "editorial": "DK",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l169",
@@ -2024,8 +2528,11 @@
   "editorial": "Alfaguara",
   "anio": 2019,
   "estado": "usado",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l170",
@@ -2036,8 +2543,11 @@
   "editorial": "Alfaguara",
   "anio": 2019,
   "estado": "usado",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l171",
@@ -2048,8 +2558,11 @@
   "editorial": "Norma",
   "anio": 2019,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l172",
@@ -2060,8 +2573,11 @@
   "editorial": "Alfaguara",
   "anio": 2006,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l173",
@@ -2072,8 +2588,11 @@
   "editorial": "Hermann Blume",
   "anio": null,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l174",
@@ -2084,8 +2603,11 @@
   "editorial": "Austral",
   "anio": 2009,
   "estado": "usado",
-  "leido": false,
-  "notas": "Camilo"
+  "notas": "Camilo",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l175",
@@ -2096,8 +2618,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": true,
-  "notas": "Ivan"
+  "notas": "Ivan",
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l176",
@@ -2108,8 +2633,11 @@
   "editorial": "RBA",
   "anio": 2017,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l177",
@@ -2120,8 +2648,11 @@
   "editorial": "Universidad del Rosario",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l178",
@@ -2132,8 +2663,11 @@
   "editorial": "Panamericana",
   "anio": 2019,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l179",
@@ -2144,8 +2678,11 @@
   "editorial": "Seix Barral",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l180",
@@ -2156,8 +2693,11 @@
   "editorial": "Luis Vives",
   "anio": 2021,
   "estado": "usado",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l181",
@@ -2168,8 +2708,11 @@
   "editorial": "Mestas",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l182",
@@ -2180,8 +2723,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l183",
@@ -2192,8 +2738,11 @@
   "editorial": "Booket",
   "anio": 2009,
   "estado": "usado",
-  "leido": false,
-  "notas": "Camilo"
+  "notas": "Camilo",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l184",
@@ -2204,8 +2753,11 @@
   "editorial": "Seix Barral",
   "anio": null,
   "estado": "usado",
-  "leido": false,
-  "notas": "Banoy"
+  "notas": "Banoy",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l185",
@@ -2216,8 +2768,11 @@
   "editorial": "Planeta",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": true,
-  "notas": "Está en donde manguito"
+  "notas": "Está en donde manguito",
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l186",
@@ -2228,8 +2783,11 @@
   "editorial": "Alfaguara",
   "anio": 2006,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l187",
@@ -2240,8 +2798,11 @@
   "editorial": "Alfaguara",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l188",
@@ -2252,8 +2813,11 @@
   "editorial": "Austral",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito"
+  "notas": "Juanito",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l189",
@@ -2264,8 +2828,11 @@
   "editorial": "Norma",
   "anio": null,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l190",
@@ -2276,8 +2843,11 @@
   "editorial": "Babilonia",
   "anio": 2017,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l191",
@@ -2288,8 +2858,11 @@
   "editorial": "Planeta",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l192",
@@ -2300,8 +2873,11 @@
   "editorial": "Alfaguara",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l193",
@@ -2312,8 +2888,11 @@
   "editorial": "Planeta",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l194",
@@ -2324,8 +2903,11 @@
   "editorial": "Planeta",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l195",
@@ -2336,8 +2918,11 @@
   "editorial": "Planeta",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l196",
@@ -2348,8 +2933,11 @@
   "editorial": "Vestigio",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l197",
@@ -2360,8 +2948,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Está en donde manguito"
+  "notas": "Está en donde manguito",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l198",
@@ -2372,8 +2963,11 @@
   "editorial": "Planeta",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l199",
@@ -2384,8 +2978,11 @@
   "editorial": "El Peregrino",
   "anio": 2016,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l200",
@@ -2396,8 +2993,11 @@
   "editorial": "Grijalbo",
   "anio": 2018,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l201",
@@ -2408,8 +3008,11 @@
   "editorial": "Planeta",
   "anio": 2021,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l202",
@@ -2420,8 +3023,11 @@
   "editorial": "Planeta",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l203",
@@ -2432,8 +3038,11 @@
   "editorial": "Espasa",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l204",
@@ -2444,8 +3053,11 @@
   "editorial": null,
   "anio": 2023,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l205",
@@ -2456,8 +3068,11 @@
   "editorial": "B",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Me gusta leer"
+  "notas": "Me gusta leer",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l206",
@@ -2468,8 +3083,11 @@
   "editorial": "Espasa",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l207",
@@ -2480,8 +3098,11 @@
   "editorial": "Photo Club",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l208",
@@ -2492,8 +3113,11 @@
   "editorial": null,
   "anio": null,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l209",
@@ -2504,8 +3128,11 @@
   "editorial": "Planeta",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l210",
@@ -2516,8 +3143,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2020,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l211",
@@ -2528,8 +3158,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito"
+  "notas": "Juanito",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l212",
@@ -2540,8 +3173,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l213",
@@ -2552,8 +3188,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l214",
@@ -2564,8 +3203,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l215",
@@ -2576,8 +3218,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l216",
@@ -2588,8 +3233,11 @@
   "editorial": "Planeta",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l217",
@@ -2600,8 +3248,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": true,
-  "notas": "Luisa María :3"
+  "notas": "Luisa María :3",
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l218",
@@ -2612,8 +3263,11 @@
   "editorial": "Paidós",
   "anio": 2019,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l219",
@@ -2624,8 +3278,11 @@
   "editorial": "Molino",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l220",
@@ -2636,8 +3293,11 @@
   "editorial": "Molino",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l221",
@@ -2648,8 +3308,11 @@
   "editorial": "Molino",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l222",
@@ -2660,8 +3323,11 @@
   "editorial": "Molino",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l223",
@@ -2672,8 +3338,11 @@
   "editorial": "Molino",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l224",
@@ -2684,8 +3353,11 @@
   "editorial": "Urano",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l225",
@@ -2696,8 +3368,11 @@
   "editorial": "Planeta",
   "anio": 2020,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l226",
@@ -2708,8 +3383,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2019,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l227",
@@ -2720,8 +3398,11 @@
   "editorial": "Duomo ediciones",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l228",
@@ -2732,8 +3413,11 @@
   "editorial": "Espasa",
   "anio": 2015,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l229",
@@ -2744,8 +3428,11 @@
   "editorial": null,
   "anio": 2008,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l230",
@@ -2756,8 +3443,11 @@
   "editorial": "Bruguera",
   "anio": 2017,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l231",
@@ -2768,8 +3458,11 @@
   "editorial": "Bruguera",
   "anio": 2017,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l232",
@@ -2780,8 +3473,11 @@
   "editorial": "Planeta",
   "anio": 2021,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l233",
@@ -2792,8 +3488,11 @@
   "editorial": "Espasa",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": true,
-  "notas": null
+  "notas": null,
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l234",
@@ -2804,8 +3503,11 @@
   "editorial": "Espasa",
   "anio": 2025,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Versión de lujo"
+  "notas": "Versión de lujo",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l235",
@@ -2816,8 +3518,11 @@
   "editorial": "Anagrama",
   "anio": 2020,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l236",
@@ -2828,8 +3533,11 @@
   "editorial": "Herder",
   "anio": 2015,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l237",
@@ -2840,8 +3548,11 @@
   "editorial": "Diana",
   "anio": null,
   "estado": "usado",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l238",
@@ -2852,8 +3563,11 @@
   "editorial": "Anagrama",
   "anio": 2017,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l239",
@@ -2864,8 +3578,11 @@
   "editorial": "Planeta",
   "anio": 2022,
   "estado": "nuevo",
-  "leido": true,
-  "notas": "Juanito"
+  "notas": "Juanito",
+  "lectura": "leido",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 100
  },
  {
   "id": "l240",
@@ -2876,8 +3593,11 @@
   "editorial": "Norma",
   "anio": null,
   "estado": "usado",
-  "leido": false,
-  "notas": "VENDER"
+  "notas": "VENDER",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l241",
@@ -2888,8 +3608,11 @@
   "editorial": "Pengüin Random House",
   "anio": 2021,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Manguito <3"
+  "notas": "Manguito <3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l242",
@@ -2900,8 +3623,11 @@
   "editorial": "DK",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l243",
@@ -2912,8 +3638,11 @@
   "editorial": "Rubin",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": null
+  "notas": null,
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l244",
@@ -2924,8 +3653,11 @@
   "editorial": "Editoriales Gamma",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  },
  {
   "id": "l245",
@@ -2936,7 +3668,10 @@
   "editorial": "Libsa",
   "anio": 2026,
   "estado": "nuevo",
-  "leido": false,
-  "notas": "Juanito :3"
+  "notas": "Juanito :3",
+  "lectura": "porleer",
+  "paginas": null,
+  "pagina": null,
+  "porcentaje": 0
  }
 ]
