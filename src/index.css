@@ -79,14 +79,39 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @keyframes sheet-in { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
 @keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
 
-/* Transición día ↔ noche: la vista nueva se abre como un círculo desde el botón. */
+/* Transición día ↔ noche: un día completo en el paisaje (el sol se pone tras las
+   montañas, el cielo se vuelve naranja y luego azul marino, sale la luna y las estrellas).
+   El resto de la interfaz se funde suavemente; el paisaje se anima en vivo. */
 ::view-transition-old(root),
 ::view-transition-new(root) {
-  animation: none;
-  mix-blend-mode: normal;
+  animation-duration: 1.4s;
+  animation-timing-function: ease-in-out;
 }
-::view-transition-old(root) { z-index: 1; }
-::view-transition-new(root) { z-index: 2; }
+::view-transition-group(hero) { animation: none; }
+::view-transition-old(hero) { display: none; }
+::view-transition-new(hero) { animation: none; }
+
+.sc-day, .sc-night, .sun, .moon, .stars, .lamp { transition-property: opacity, transform; transition-duration: 2.6s; transition-timing-function: cubic-bezier(.45,0,.35,1); }
+.sc-day { opacity: 1; }
+.sc-night { opacity: 0; }
+.dark .sc-day { opacity: 0; }
+.dark .sc-night { opacity: 1; }
+.sun { transform: translateY(0); }
+.dark .sun { transform: translateY(250px); }
+.moon { transform: translateY(250px); transition-delay: 0.7s; }
+.dark .moon { transform: translateY(0); }
+.stars { opacity: 0; transition-delay: 1.1s; transition-duration: 1.8s; }
+.dark .stars { opacity: 1; }
+.lamp { opacity: 0; transition-delay: 1.6s; transition-duration: 1.4s; }
+.dark .lamp { opacity: 1; }
+.dusk { opacity: 0; pointer-events: none; }
+.theme-anim .dusk { animation: dusk 2.8s ease-in-out; }
+@keyframes dusk { 0% { opacity: 0; } 45% { opacity: 0.95; } 100% { opacity: 0; } }
+.theme-anim .hero-ui * { transition: color 1.8s ease, background-color 1.8s ease, border-color 1.8s ease; }
+@media (prefers-reduced-motion: reduce) {
+  .sc-day, .sc-night, .sun, .moon, .stars, .lamp { transition: none; }
+  .theme-anim .dusk { animation: none; }
+}
 @media (prefers-reduced-motion: no-preference) {
   body, aside, main { transition: background-color 0.4s ease, color 0.4s ease; }
 }

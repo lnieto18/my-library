@@ -8,8 +8,8 @@ interface Ctx {
   mode: ThemeMode
   dark: boolean
   setMode: (m: ThemeMode) => void
-  /** Cambia entre claro y noche; con `origin` anima como un amanecer/atardecer desde ese punto. */
-  toggle: (origin?: { x: number; y: number }) => void
+  /** Cambia entre claro y noche con la animación del paisaje (el sol se pone / sale la luna). */
+  toggle: () => void
 }
 const ThemeCtx = createContext<Ctx | null>(null)
 
@@ -41,28 +41,20 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
     localStorage.setItem(KEY, m)
     setModeState(m)
   }, [])
-  const toggle = useCallback(
-    (origin?: { x: number; y: number }) => {
-      const next: ThemeMode = dark ? 'claro' : 'noche'
-      const apply = () => {
-        flushSync(() => setMode(next))
-        document.documentElement.classList.toggle('dark', next === 'noche')
-      }
-      const vt = (document as Document & { startViewTransition?: (cb: () => void) => { ready: Promise<void> } }).startViewTransition
-      if (!vt || matchMedia('(prefers-reduced-motion: reduce)').matches) return apply()
-      const x = origin?.x ?? innerWidth / 2
-      const y = origin?.y ?? 0
-      const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y))
-      const t = vt.call(document, apply)
-      t.ready.then(() => {
-        document.documentElement.animate(
-          { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${radius}px at ${x}px ${y}px)`] },
-          { duration: 900, easing: 'cubic-bezier(.65,.05,.25,1)', pseudoElement: '::view-transition-new(root)' },
-        )
-      }).catch(() => {})
-    },
-    [dark, setMode],
-  )
+  const toggle = useCallback(() => {
+    const next: ThemeMode = dark ? 'claro' : 'noche'
+    const root = document.documentElement
+    const apply = () => {
+      flushSync(() => setMode(next))
+      root.classList.toggle('dark', next === 'noche')
+    }
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return apply()
+    root.classList.add('theme-anim')
+    window.setTimeout(() => root.classList.remove('theme-anim'), 3000)
+    const vt = (document as Document & { startViewTransition?: (cb: () => void) => unknown }).startViewTransition
+    if (vt) vt.call(document, apply)
+    else apply()
+  }, [dark, setMode])
 
   const value = useMemo(() => ({ mode, dark, setMode, toggle }), [mode, dark, setMode, toggle])
   return <ThemeCtx value={value}>{children}</ThemeCtx>

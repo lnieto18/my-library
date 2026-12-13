@@ -32,10 +32,7 @@ const TITLES: Record<View, [string, string]> = {
 export default function App() {
   const { books, ready, add, update, remove, addMany, replaceAll } = useBooks()
   const { dark, toggle: toggleTheme } = useTheme()
-  const toggle = (e: React.MouseEvent<HTMLElement>) => {
-    const r = e.currentTarget.getBoundingClientRect()
-    toggleTheme({ x: r.left + r.width / 2, y: r.top + r.height / 2 })
-  }
+  const toggle = () => toggleTheme()
   const [view, setView] = useState<View>('catalogo')
   const [filters, setFilters] = useState<Filters>(emptyFilters)
   const [openId, setOpenId] = useState<string | null>(null)
